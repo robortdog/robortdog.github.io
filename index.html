@@ -16,12 +16,19 @@
 <div class="project"><h3><span class="number">01</span>Can an AI agent reach a hotel’s availability?</h3>
 <p>With <a href="https://github.com/robortdog/agentlens">AgentLens</a>, I’m looking at hotel and restaurant websites from an agent’s side of the screen. A scan of 21 Singapore venues found detectable booking engines on 15. But a scan alone doesn’t tell the whole story.</p>
 <p>In a small manual field test, agent modes reached live availability in 5 of 5 attempts; chat modes did so in 0 of 6. The useful problems were in the booking flow: dates resetting, guest counts changing, banners getting in the way.</p>
-<p class="meta">December 2026 · Early field observations, not a benchmark. Published runner journeys are offline replays of the manual tests; a live batch is still to come.</p></div>
+<p class="meta">December 2026 · Early field observations, not a benchmark. Published runner journeys are offline replays of the manual tests; a live batch is still to come.</p><p class="meta"><a href="https://robortdog.github.io/agentlens/">Live dashboard ?</a> ? <a href="https://github.com/robortdog/agentlens">Source on GitHub ?</a></p></div>
 <div class="project"><h3><span class="number">02</span>Why does AI recommend one business over another?</h3>
 <p>I started <a href="https://github.com/robortdog/rang-ai">Rang AI</a> thinking AI might be getting service prices wrong. A run of 75 answers about Singapore renovation changed that idea: in the hand-checked analysis, 56 of 60 price answers overlapped the reference ranges.</p>
 <p>The more interesting question became who gets mentioned. Across 15 recommendation answers, 53 firms appeared, but only 14 appeared more than once. For budget-led questions, published prices often gave AI a reason to recommend a firm—even when those prices came from a directory.</p>
-<p class="meta">November 2026 · 25 questions, three repeats, one model, one market, one day. The relationship between public prices and recommendations is a correlation, not a causal result.</p></div>
+<p class="meta">November 2026 · 25 questions, three repeats, one model, one market, one day. The relationship between public prices and recommendations is a correlation, not a causal result.</p><p class="meta"><a href="https://robortdog.github.io/rang-ai/">Live findings &amp; answer explorer ?</a> ? <a href="https://github.com/robortdog/rang-ai">Source on GitHub ?</a></p></div>
+<div class="project"><h3><span class="number">03</span>What did my coding agent actually do?</h3>
+<p>With <a href="https://github.com/robortdog/guard">Guard</a>, I?m exploring how to review a coding agent?s work after a session. It reads local Claude Code logs and uses rules to flag operations worth checking, including file deletion, permission changes and commands that send data out.</p>
+<p>It produces a Markdown report with sensitive values redacted, without changing the logs or making network requests. The findings are prompts for a person to review, not proof that an action was unsafe.</p>
+<p class="meta">An early Python command-line tool ? <a href="https://github.com/robortdog/guard">Source on GitHub ?</a></p></div>
 </section>
+<section aria-labelledby="github-title"><h2 id="github-title">Elsewhere on GitHub</h2>
+<p>I also keep <a href="https://github.com/robortdog?tab=repositories&amp;type=fork">forks of other people?s projects</a> to explore tools and ideas. Those projects belong to their upstream authors.</p>
+<p class="meta"><a href="https://github.com/robortdog/robortdog">Profile README ?</a> ? <a href="https://github.com/robortdog/robortdog.github.io">This website?s source ?</a> ? <a href="https://github.com/robortdog?tab=repositories">All public repositories ?</a></p></section>
 <section aria-labelledby="practice-title"><h2 id="practice-title">Closer to my day job</h2>
 <p>At work, I designed an AI-assisted claim-to-payment workflow by mapping the process, writing specifications, and directing coding agents to build it.</p>
 <div class="note"><p>Claim preparation went from more than a day to under an hour. Payment-certificate reconciliation went from about four hours to under thirty minutes.</p><p class="meta">A single-user pilot handling 50+ claims a month. I’m still tuning it.</p></div>
